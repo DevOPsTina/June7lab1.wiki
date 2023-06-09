@@ -1,1 +1,1 @@
-also a wiki page just for test.
+[test sub](https://github.com/DevOPsTina/June7lab1.wiki.git)also a wiki page just for test.
